@@ -3,10 +3,10 @@
   "version": "1.0.0",
   "description": "Decoupled Express backend for ArtHub",
   "main": "dist/server.js",
-  "type": "module",
+  
   "scripts": {
     "build": "tsc",
-    "start": "node server.ts",
+    "start": "node dist/server.js",
     "dev": "tsx server.ts"
   },
   "dependencies": {

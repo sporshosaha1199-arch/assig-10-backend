@@ -15,7 +15,7 @@ import adminRouter from './routes/admin';
 dotenv.config();
 
 const app = express();
-const PORT = process.env.PORT || 5000;
+const PORT = Number(process.env.PORT) || 5000;
 
 // Enable CORS so backend can accept requests from frontend's port
 app.use(cors({
